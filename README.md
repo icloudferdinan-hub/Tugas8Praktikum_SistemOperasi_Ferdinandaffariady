@@ -1,0 +1,1 @@
+# Tugas8Praktikum_SistemOperasi_Ferdinandaffariady
